@@ -1,0 +1,51 @@
+﻿# Python environments, builds and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+artifacts/
+
+# Runtime downloads
+/vosk-model-*/
+/deskdive.exe
+/.orbit-install-*/
+*.zip
+*.part
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+/secrets.json
+/credentials.json
+
+# Test output and recordings
+*.log
+*.tmp
+/playwright-report/
+/test-results/
+/recordings/
+/offline.png
+/.bench/
+
+# Editor and operating system files
+~$*
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
